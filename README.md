@@ -1,16 +1,18 @@
-# Agentic AI (AI4015) – Assignment Beta, Fall 2026
+# Language model experiments · Agentic AI
 
-Zaid Bin Naveed · Roll No. 23K-0028 · FAST-NUCES Karachi
+Five studies cover API selection, LoRA, distillation, model evaluation and retrieval. Start with a question below to inspect the saved outputs before rerunning the experiment.
+
+Assignment Beta · AI4015 · Fall 2026 · Zaid Bin Naveed · 23K-0028 · FAST-NUCES Karachi
 
 Each question folder has its working (notebook or scripts), a `results/` folder, a `build_report.py` that writes the Word deliverable from those results, and the deliverable itself (`Assignment_Beta_Question_no_<n>_23K-0028.docx`, plus a PDF export).
 
 | Folder | Question | What is inside |
 |---|---|---|
-| `Q1_SaafHawa/` | Closed API vs self-hosted open model for the SaafHawa WhatsApp agent | `models.csv` holds the raw research for 19 models, with a source URL per field. `cost_inputs.csv` holds the numbers used in the calculations. `q1_calculations.ipynb` and `q1_calculations.xlsx` contain the calculations with live formulas. `tool_latency.py` measures the tools and writes `timing_log.csv`, the raw timing log. `knowledge_base.json` holds the NDMA, WHO, EPA and NWS advisories. `research_notes/` explains how each value was found. `ai_declaration.md` is the AI-use declaration. |
-| `Q2_LoRA_Comparison/` | LoRA vs QLoRA vs DoRA vs AdaLoRA on Qwen2.5-1.5B-Instruct for function calling | `Assignment_Beta_Question_no_2_23K-0028.ipynb` is the Colab notebook: base model plus the 4 methods, rank sweep, merged vs unmerged speed, and failure collection. `build_report.py` turns `results/*.json` into the report. |
-| `Q3_Distillation/` | Knowledge-distillation loss, gradient and one update step | `q3_distillation.ipynb` holds the numpy working with a finite-difference gradient check. The report shows every step by hand. |
-| `Q4_LLM_Evaluation/` | Confusion-matrix metrics, prompt stability, BLEU/ROUGE/METEOR, perplexity | `Assignment_Beta_Question_no_4_23K-0028.ipynb` does every metric by hand and asserts that it matches scikit-learn, NLTK and rouge-score. |
-| `Q5_RAG_Paper_Summary/` | Two-page summary of Ersoy & Erşahin (2025), IEEE Access 13:194185 | `build_summary.py` and the summary document. |
+| [Q1_SaafHawa](Q1_SaafHawa/) | Closed API vs self-hosted open model for the SaafHawa WhatsApp agent | `models.csv` holds the raw research for 19 models, with a source URL per field. `cost_inputs.csv` holds the numbers used in the calculations. `q1_calculations.ipynb` and `q1_calculations.xlsx` contain the calculations with live formulas. `tool_latency.py` measures the tools and writes `timing_log.csv`, the raw timing log. `knowledge_base.json` holds the NDMA, WHO, EPA and NWS advisories. `research_notes/` explains how each value was found. `ai_declaration.md` is the AI-use declaration. |
+| [Q2_LoRA_Comparison](Q2_LoRA_Comparison/) | LoRA vs QLoRA vs DoRA vs AdaLoRA on Qwen2.5-1.5B-Instruct for function calling | `Assignment_Beta_Question_no_2_23K-0028.ipynb` is the Colab notebook: base model plus the 4 methods, rank sweep, merged vs unmerged speed, and failure collection. `build_report.py` turns `results/*.json` into the report. |
+| [Q3_Distillation](Q3_Distillation/) | Knowledge-distillation loss, gradient and one update step | `q3_distillation.ipynb` holds the numpy working with a finite-difference gradient check. The report shows every step by hand. |
+| [Q4_LLM_Evaluation](Q4_LLM_Evaluation/) | Confusion-matrix metrics, prompt stability, BLEU/ROUGE/METEOR, perplexity | `Assignment_Beta_Question_no_4_23K-0028.ipynb` does every metric by hand and asserts that it matches scikit-learn, NLTK and rouge-score. |
+| [Q5_RAG_Paper_Summary](Q5_RAG_Paper_Summary/) | Two-page summary of Ersoy & Erşahin (2025), IEEE Access 13:194185 | `build_summary.py` and the summary document. |
 | `common/` | Shared helpers | `docx_utils.py`: document styling and PDF export. |
 
 ## Setup
